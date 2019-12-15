@@ -69,7 +69,7 @@ The report contains all the entries found in the whole profile. It also presents
 
 Remove duplicates and improve existing entries, add new ones if needed and delete unneeded ones.
 
-Rerun a) and re-adjust until the profile is clean.
+Rerun a) and b) until the profile is clean.
 
 # 2. Subsequent Runs
 ## 2.1. Tokenize with Updated Profile
